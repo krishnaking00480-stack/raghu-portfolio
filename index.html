@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raghukrishnan V | AI & Data Science</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<canvas id="bg-animation"></canvas>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+<div class="nav-container">
+<div class="logo">RAGHUKRISHNAN V</div>
+<ul class="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#experience">Internship</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div class="menu-toggle">&#9776;</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+<div class="hero-text">
+<h1>RAGHUKRISHNAN V</h1>
+<h3><span id="typing"></span></h3>
+<p>
+Building intelligent automation systems, AI-based detection models,
+and scalable IoT architecture for real-world problem solving.
+</p>
+
+<div class="hero-buttons">
+<a href="#projects" class="btn">Explore My Work</a>
+<a href="resume.pdf" download class="btn secondary-btn">Download Resume</a>
+</div>
+</div>
+
+<div class="hero-img">
+<img src="profile.png" alt="Raghukrishnan V">
+</div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="section" data-aos="fade-up">
+<h2>About Me</h2>
+
+<div class="about-box">
+
+<p>
+I am a driven B.Tech student specializing in Artificial Intelligence 
+and Data Science at Ganadipathy Tulsi's Jain Engineering College. 
+I focus on building intelligent systems that automate real-world processes.
+</p>
+
+<p>
+My interests lie in workflow automation, AI-powered monitoring systems, 
+API integration, and IoT-based architectures. I enjoy designing 
+complete end-to-end solutions rather than isolated components.
+</p>
+
+<p>
+I believe in system-level thinking — connecting machine learning models, 
+backend logic, and real-time communication into scalable digital solutions. 
+My goal is to grow into an AI Systems Engineer capable of building 
+impact-driven intelligent infrastructure.
+</p>
+
+</div>
+</section>
+
+
+
+<!-- INTERNSHIP -->
+<section id="experience" class="section" data-aos="fade-right">
+<h2>Internship Experience</h2>
+<div class="card">
+<h3>Summer Intern – MEND IT</h3>
+<p>
+Developed workflow automation pipelines using n8n, Gmail API,
+and Google Sheets integration to streamline lead management.
+</p>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section" data-aos="zoom-in">
+<h2>Projects</h2>
+
+<div class="card clickable" onclick="openModal('p1')">
+<h3>Lead Management Automation using n8n</h3>
+<p>Click to view detailed workflow explanation</p>
+</div>
+
+<div class="card clickable" onclick="openModal('p2')">
+<h3>Slack Message Automation using PHP & Slack API</h3>
+<p>Click to view API integration breakdown</p>
+</div>
+
+<div class="card clickable" onclick="openModal('p3')">
+<h3>IoT-Based Accident Detection & Emergency Alert System</h3>
+<p>Click to view AI + IoT architecture</p>
+</div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section" data-aos="fade-left">
+<h2>Technical Skills</h2>
+<div class="skills-grid">
+<div>Python</div>
+<div>Machine Learning</div>
+<div>YOLO / OpenCV</div>
+<div>PHP</div>
+<div>JavaScript</div>
+<div>API Integration</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section" data-aos="fade-up">
+<h2>Contact</h2>
+<p><strong>Phone:</strong> 8939262210</p>
+<p><a href="https://www.linkedin.com/in/raghukrishnan-v-bb0422340/" target="_blank">LinkedIn</a></p>
+<p><a href="https://github.com/krishnaking00480-stack" target="_blank">GitHub</a></p>
+</section>
+
+<!-- FLOATING ICONS -->
+<div class="floating-icons">
+<a href="tel:8939262210">📞</a>
+<a href="https://www.linkedin.com/in/raghukishnan-v-bb0422340/" target="_blank">💼</a>
+<a href="https://github.com/krishnaking00480-stack" target="_blank">💻</a>
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+<div class="modal-content">
+<span class="close" onclick="closeModal()">&times;</span>
+<div id="modal-body"></div>
+</div>
+</div>
+
+<footer>
+<p>© 2026 Raghukrishnan V</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
